@@ -15,7 +15,11 @@ Le dépôt distant est `Jerom138/magie`. Le site utilise des chemins relatifs et
 3. Sous **Build and deployment**, choisir **Deploy from a branch**, puis `main` et `/ (root)`, et enregistrer.
 4. Attendre la publication, puis vérifier l’adresse affichée par **Visit site**, les dix liens et le rendu sur tablette.
 
-Le fichier `.nojekyll` évite un traitement Jekyll inutile. La procédure suit la [documentation GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site). Ne créer le QR code imprimable qu’après avoir ouvert et testé l’URL publique définitive.
+Le fichier `.nojekyll` évite un traitement Jekyll inutile. La procédure suit la [documentation GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
+
+## Carte cadeau et QR code
+
+L’URL publique `https://jerom138.github.io/magie/` a été vérifiée avant la génération du QR code. La [carte A6](cadeau/carte.html) s’ouvre dans le navigateur et s’imprime à 100 %, sans en-tête ni pied de page. Le QR code est aussi disponible seul en [SVG](cadeau/qr-magie.svg) et en [PNG](cadeau/qr-magie.png). Tester le scan réel sur un téléphone avant d’offrir la carte.
 
 ## Préparer le cadeau
 
